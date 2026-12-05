@@ -5,7 +5,7 @@ lang: en
 
 # Privacy Policy (nagimo)
 
-Last updated: 2026-11-23
+Last updated: 2026-12-06
 
 [日本語](../)
 
@@ -39,7 +39,7 @@ You can revoke these permissions at any time in the iPhone Settings app.
 ## 4. Usage statistics (Firebase Analytics)
 To understand how features are used and improve them, the app uses Firebase Analytics (Google Analytics), provided by Google LLC. The following information is sent to Google's servers:
 
-- **Actions**: that you started a pause, and the length you chose (5 minutes, 15 minutes, 1 hour, or until tomorrow). If you end a pause before it expires, that you did so, the length you had chosen, and how many minutes it actually lasted. Which lock method you chose (Switch by Place or Lock by Time Only), whether you chose it during setup or in Settings, and which one is currently set. That a lock-time suggestion was shown, whether you applied or dismissed it, and if applied, how many hours it locks and whether you changed the time first.
+- **Actions**: that you started a pause, and the length you chose (5 minutes, 15 minutes, 1 hour, or until tomorrow). If you end a pause before it expires, that you did so, the length you had chosen, and how many minutes it actually lasted. Which lock method you chose (Switch by Place or Lock by Time Only), whether you chose it during setup or in Settings, and which one is currently set. That a lock-time suggestion was shown, whether you applied or dismissed it, and if applied, how many hours it locks and whether you changed the time first. That the app asked to show the App Store rating prompt, and what prompted it (after locking for a few days, after ending a pause early, or after finishing the year-end challenge). Whether you rated the app, and your rating, are not sent.
 - **App usage**: information Firebase Analytics records automatically, such as opening the app for the first time or starting to use it.
 - **Device information**: such as device model, OS version, and language.
 - **App identifier**: an identifier Firebase Analytics assigns to each installation of the app. It is not tied to your name or any account.

@@ -57,6 +57,8 @@ For how Google handles information, see the [Google Privacy Policy](https://poli
 
 The app has no setting to turn these statistics off. Once you delete the app from your device, nothing further is sent.
 
+<!-- app-bento:analytics pause_started pause_started.duration pause_ended_early pause_ended_early.duration pause_ended_early.minutes_paused review_prompt_requested review_prompt_requested.reason lock_mode_chosen lock_mode_chosen.source lock_mode_chosen.uses_places uses_places lock_suggestion_shown lock_suggestion_applied lock_suggestion_applied.edited lock_suggestion_applied.hours lock_suggestion_dismissed -->
+
 ## 5. Sharing with third parties
 We never sell your information. Apart from using Google's service for the statistics in Section 4, we do not provide it to third parties.
 

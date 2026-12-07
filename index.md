@@ -4,7 +4,7 @@ title: プライバシーポリシー
 
 # プライバシーポリシー（nagimo）
 
-最終更新日: 2026-12-06
+最終更新日: 2026-12-07
 
 [English](en/)
 
@@ -38,7 +38,7 @@ title: プライバシーポリシー
 ## 4. 利用状況の集計（Firebase Analytics）
 本アプリは、機能がどのくらい使われているかを把握して改善するために、Google LLC が提供する Firebase Analytics（Google アナリティクス）を利用しています。次の情報が Google のサーバーに送信されます。
 
-- **操作の記録**：一時停止を開始したことと、選んだ時間（5分・15分・1時間・明日まで）。期限より前に一時停止をやめたときは、そのことと、選んでいた時間、実際に止めていた長さ（分単位）。ロック方法として「場所で切り替える」「時間だけでロック」のどちらを選んだか（初回の案内で選んだか、設定で選んだか）と、いまどちらにしているか。ロックする時間の提案を表示したこと、提案に沿ってロックしたか閉じたか、ロックした場合はその長さ（時間単位）と、時間を変えてから設定したか。App Store の評価のお願いを表示しようとしたことと、そのきっかけ（ロックを続けて数日たったとき・一時停止を早めに切り上げたとき・年末年始チャレンジを終えたとき）。評価したかどうかや、評価の内容は送りません。
+- **操作の記録**：一時停止を開始したことと、選んだ時間（5分・15分・1時間・明日まで）。期限より前に一時停止をやめたときは、そのことと、選んでいた時間、実際に止めていた長さ（分単位）。ロック方法として「場所で切り替える」「時間だけでロック」のどちらを選んだか（初回の案内で選んだか、設定で選んだか）と、いまどちらにしているか。ロックする時間の提案を表示したこと、提案に沿ってロックしたか閉じたか、ロックした場合はその長さ（時間単位）と、時間を変えてから設定したか。App Store の評価のお願いを表示しようとしたことと、そのきっかけ（ロックを続けて数日たったとき・一時停止を早めに切り上げたとき・年末年始チャレンジを終えたとき）。評価したかどうかや、評価の内容は送りません。チャレンジを共有する操作をしたことと、そのときのチャレンジの段階、ロックした日数。実際に共有したかどうかは送りません。
 - **利用の記録**：アプリを初めて開いたことや、使い始めたことなど、Firebase Analytics が自動で記録する情報。
 - **端末の情報**：機種、OS のバージョン、言語など。
 - **アプリの識別子**：Firebase Analytics がアプリのインストールごとに割り当てる識別子。氏名やアカウントとは結びついていません。
@@ -56,7 +56,7 @@ Google による情報の取り扱いは、[Google のプライバシーポリ�
 
 本アプリには、この集計を止める設定はありません。本アプリを端末から削除すると、以後は送信されません。
 
-<!-- app-bento:analytics pause_started pause_started.duration pause_ended_early pause_ended_early.duration pause_ended_early.minutes_paused review_prompt_requested review_prompt_requested.reason lock_mode_chosen lock_mode_chosen.source lock_mode_chosen.uses_places uses_places lock_suggestion_shown lock_suggestion_applied lock_suggestion_applied.edited lock_suggestion_applied.hours lock_suggestion_dismissed -->
+<!-- app-bento:analytics pause_started pause_started.duration pause_ended_early pause_ended_early.duration pause_ended_early.minutes_paused review_prompt_requested review_prompt_requested.reason lock_mode_chosen lock_mode_chosen.source lock_mode_chosen.uses_places uses_places lock_suggestion_shown lock_suggestion_applied lock_suggestion_applied.edited lock_suggestion_applied.hours lock_suggestion_dismissed challenge_shared challenge_shared.locked_days challenge_shared.phase -->
 
 ## 5. 第三者提供
 利用者の情報を販売することはありません。第 4 項の集計のために Google のサービスを利用するほかは、第三者へ提供しません。
